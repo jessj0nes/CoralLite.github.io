@@ -82,6 +82,7 @@ Cross-species generalisation remains the hardest setting; topology loss improves
 
 ### **Citation**
 
+{% raw %}
 ```BibTeX
 @inproceedings{jones2026corallite,
   title     = {{CoralLite}: $\mu$CT Reconstruction of Coral Colonies from Individual Corallites},
@@ -91,6 +92,7 @@ Cross-species generalisation remains the hardest setting; topology loss improves
   url       = {https://arxiv.org/abs/2605.15093}
 }
 ```
+{% endraw %}
 
 ---
 
