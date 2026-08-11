@@ -1,3 +1,8 @@
+---
+layout: default
+title: CoralLite
+---
+
 ![](assets/media/images/pipeline_overview.png)
 
 ---
