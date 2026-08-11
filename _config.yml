@@ -1,0 +1,9 @@
+theme: jekyll-theme-cayman
+title: "CoralLite: μCT Reconstruction of Coral Colonies from Individual Corallites"
+description: "Jess Jones, Leonardo Bertini, Kenneth Johnson, Erica Hendy, Tilo Burghardt"
+show_downloads: true
+
+paper_url: "https://arxiv.org/abs/2605.15093"
+arxiv_url: "https://arxiv.org/abs/2605.15093"
+code_url: "https://github.com/jessj0nes/Individual-Corallite-Reconstruction"
+dataset_url: "https://github.com/jessj0nes/Individual-Corallite-Reconstruction#data-organisation--"
