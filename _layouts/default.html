@@ -16,7 +16,15 @@
 
     <header class="page-header" role="banner">
       <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
-      <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline }}</h2>
+      <h2 class="project-tagline">
+        {% if site.authors %}
+          {% for author in site.authors %}
+            <a href="{{ author.url }}">{{ author.name }}</a>{% unless forloop.last %}, {% endunless %}
+          {% endfor %}
+        {% else %}
+          {{ page.description | default: site.description | default: site.github.project_tagline }}
+        {% endif %}
+      </h2>
       {% if site.github.is_project_page %}
         <a href="{{ site.paper_url }}" class="btn">Paper</a>
         <a href="{{ site.arxiv_url }}" class="btn">arXiv</a>

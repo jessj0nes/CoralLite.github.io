@@ -3,6 +3,18 @@ title: "CoralLite: μCT Reconstruction of Coral Colonies from Individual Coralli
 description: "Jess Jones, Leonardo Bertini, Kenneth Johnson, Erica Hendy, Tilo Burghardt"
 show_downloads: true
 
+authors:
+  - name: Jess Jones
+    url: https://jessj0nes.github.io
+  - name: Leonardo Bertini
+    url: https://profiles.liverpool.ac.uk/34392-leonardo-bertini
+  - name: Kenneth Johnson
+    url: https://www.nhm.ac.uk/our-science/people/kenneth-johnson.html
+  - name: Erica Hendy
+    url: https://research-information.bris.ac.uk/en/persons/erica-hendy/
+  - name: Tilo Burghardt
+    url: https://tilo.earth
+
 plugins:
   - jekyll-seo-tag
   - jekyll-feed
