@@ -1,0 +1,15 @@
+/* Author links in header — match tagline colour, not default blue */
+.page-header .project-tagline a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+}
+
+.page-header .project-tagline a:hover,
+.page-header .project-tagline a:focus {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.page-header .project-tagline a:visited {
+  color: rgba(255, 255, 255, 0.85);
+}
