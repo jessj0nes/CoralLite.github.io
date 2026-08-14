@@ -17,6 +17,8 @@ On unseen slices of the same colony, the resulting model reaches **0.94 topologi
 
 We publish the full dataset of **697 μCT slices**, **37 partial or full slice annotations**, and all **network weights and source code** with this work to enable reproducibility and future research.
 
+**Download:** [Zenodo — 10.5281/zenodo.21935696](https://doi.org/10.5281/zenodo.21935696) (DOI reserved; resolves on publication)
+
 ---
 
 ### **Dataset**
@@ -90,6 +92,14 @@ Cross-species generalisation remains the hardest setting; topology loss improves
   booktitle = {Proceedings of the CVBMC Workshop at the International Conference on Pattern Recognition (ICPR)},
   year      = {2026},
   url       = {https://arxiv.org/abs/2605.15093}
+}
+
+@dataset{jones2026corallite_data,
+  author    = {Jones, Jess and Bertini, Leonardo and Johnson, Kenneth and Hendy, Erica and Burghardt, Tilo},
+  title     = {{CoralLite}: $\mu$CT Coral Dataset and Model Weights},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.21935696}
 }
 ```
 {% endraw %}

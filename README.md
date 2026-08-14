@@ -28,6 +28,6 @@ Then open http://127.0.0.1:4000
 | --- | --- |
 | Paper / arXiv | https://arxiv.org/abs/2605.15093 |
 | Code | https://github.com/jessj0nes/Individual-Corallite-Reconstruction |
-| Dataset | Code repo data section (update when a DOI/data repository is live) |
+| Dataset | https://doi.org/10.5281/zenodo.21935696 |
 
-Update `dataset_url` in `_config.yml` when the dataset receives a permanent repository DOI (e.g. Bristol data.bris).
+Edit `_config.yml` to change paper/code/dataset button URLs.
