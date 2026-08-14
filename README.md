@@ -26,7 +26,7 @@ Then open http://127.0.0.1:4000
 
 | Button | URL |
 | --- | --- |
-| Paper / arXiv | https://arxiv.org/abs/2605.15093 |
+| Paper | https://arxiv.org/abs/2605.15093 |
 | Code | https://github.com/jessj0nes/Individual-Corallite-Reconstruction |
 | Dataset | https://doi.org/10.5281/zenodo.21935696 |
 

@@ -21,6 +21,5 @@ plugins:
   - jekyll-remote-theme
 
 paper_url: "https://arxiv.org/abs/2605.15093"
-arxiv_url: "https://arxiv.org/abs/2605.15093"
 code_url: "https://github.com/jessj0nes/Individual-Corallite-Reconstruction"
 dataset_url: "https://doi.org/10.5281/zenodo.21935696"
