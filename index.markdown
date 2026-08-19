@@ -91,7 +91,7 @@ Cross-species generalisation remains the hardest setting; topology loss improves
   author    = {Jones, Jess and Bertini, Leonardo and Johnson, Kenneth and Hendy, Erica and Burghardt, Tilo},
   booktitle = {Proceedings of the CVBMC Workshop at the International Conference on Pattern Recognition (ICPR)},
   year      = {2026},
-  url       = {https://arxiv.org/abs/2605.15093}
+  url       = {https://icpr2026orgteam.github.io/WSpapers/pdfs/paper_0164.pdf}
 }
 
 @dataset{jones2026corallite_data,

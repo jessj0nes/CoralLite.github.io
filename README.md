@@ -1,6 +1,6 @@
 # CoralLite project website
 
-Project page for **CoralLite: μCT Reconstruction of Coral Colonies from Individual Corallites** ([arXiv:2605.15093](https://arxiv.org/abs/2605.15093)).
+Project page for **CoralLite: μCT Reconstruction of Coral Colonies from Individual Corallites** ([ICPR 2026 paper](https://icpr2026orgteam.github.io/WSpapers/pdfs/paper_0164.pdf)).
 
 Styled after the [PanAf20K project page](https://obrookes.github.io/panaf.github.io/) using GitHub Pages and the Cayman Jekyll theme.
 
@@ -26,7 +26,7 @@ Then open http://127.0.0.1:4000
 
 | Button | URL |
 | --- | --- |
-| Paper | https://arxiv.org/abs/2605.15093 |
+| Paper | https://icpr2026orgteam.github.io/WSpapers/pdfs/paper_0164.pdf |
 | Code | https://github.com/jessj0nes/Individual-Corallite-Reconstruction |
 | Dataset | https://doi.org/10.5281/zenodo.21935696 |
 
